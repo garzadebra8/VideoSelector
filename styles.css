@@ -1,0 +1,104 @@
+h1{ color:mediumblue;
+font-family: "Pixelify Sans", sans-serif;
+  font-weight: weight;
+  font-style: normal;
+    font-size: 60px;
+    text-align: center;
+   
+}
+
+img{
+  display: block;
+  margin: 0 auto;
+  width:150px;
+  height:150px;
+  align-items: center;
+}
+
+p{
+  font-family: "Pixelify Sans", sans-serif;
+  font-weight: normal;
+  font-style: normal;
+    font-size: 30px;
+    text-align: center;
+    color:yellow
+
+}
+
+body {
+  background-color: limegreen;
+}
+
+label{
+  font-family: "Pixelify Sans", sans-serif;
+  font-weight: normal;
+  font-style: normal;
+    font-size: 30px;
+    text-align: center;
+    display: block;
+    align-items: center;
+    color:yellow;
+}
+
+ .ageInput{
+  font-family: "Pixelify Sans", sans-serif;
+  font-weight: normal;
+  font-style: normal;
+    font-size: 18px;
+    text-align: center;
+    border-radius: 8px;
+    padding: 5px;
+    border: 2px solid mediumblue;
+    align-items: center;
+    display: block;
+    margin: 0 auto;
+}
+
+button{
+  font-family: "Pixelify Sans", sans-serif;
+  font-weight: normal;
+  font-style: normal;
+    font-size: 20px;
+    text-align: center;
+    align-items: center;
+    display: block;
+    margin: 0 auto;
+    background-color: mediumblue;
+    color: white;
+    border-radius: 12px;
+    padding: 8px 20px;
+    border: none;
+    cursor: pointer;
+      animation: bob 1s infinite;
+      
+
+ 
+}
+
+
+@keyframes bob {
+  0%, 100% {
+    transform: translateY(0); /* Start and end position (original) */
+  }
+  50% {
+    transform: translateY(-10px); /* Move up 10 pixels in the middle of the animation */
+  }
+}
+
+button:hover {
+  animation-play-state: paused;
+  box-shadow: 1px 1px 68px 23px yellow;
+  transform: scale(1.05); 
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+iframe{
+  display: block;
+  margin: 0 auto;
+  border: 5px solid mediumblue;
+  border-radius: 15px;
+}
+
+
+
+  
