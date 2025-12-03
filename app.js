@@ -18,13 +18,4 @@ function checkAgeAndRedirect() {
   else if (age >= 29 && age <= 44) {
     window.location.href = "millenials.html"; // Millennials
   } 
-  else if (age >= 45 && age <= 60) {
-    window.location.href = "genx.html"; // Gen X
-  } 
-  else if (age >= 61 && age <= 79) {
-    window.location.href = "babyboomers.html"; // Baby Boomers
-  } 
-  else if (age >= 80) {
-    window.location.href = "silentgen.html"; // Silent Generation
-  }
-}
+  else if (age >= 45 && 
